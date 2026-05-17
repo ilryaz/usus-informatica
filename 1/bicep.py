@@ -6,5 +6,5 @@ v = "АБ АВ БГ БВ ГВ ГД ВД ДЕ".split()
 print(*range(1, 8))
 
 for p in permutations("АБВГДЕ"):
-    if all(str(p.index(b) + 1) in s[p.index(a)] for a, b in v):
+    if all(str(p.index(a) + 1) in s[p.index(b)] for a, b in v):
         print(p)
